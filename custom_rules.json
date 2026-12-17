@@ -1,0 +1,76 @@
+{
+  "_version": "1.0",
+  "_description": "高级版自定义规则。修改任意值后保存即可生效，用于异常预警和趋势分析。",
+  "thresholds": {
+    "blood_sugar": {
+      "label": "空腹血糖 (mmol/L)",
+      "unit": "mmol/L",
+      "low_warning": 3.9,
+      "low_danger": 2.8,
+      "high_warning": 6.1,
+      "high_danger": 7.0,
+      "note": "参考《中国2型糖尿病防治指南（2024版）》：空腹血糖正常 <6.1，受损 6.1~7.0，糖尿病 ≥7.0"
+    },
+    "postprandial_glucose": {
+      "label": "餐后2h血糖 (mmol/L)",
+      "unit": "mmol/L",
+      "low_warning": 3.9,
+      "high_warning": 7.8,
+      "high_danger": 11.1,
+      "note": "参考《中国2型糖尿病防治指南（2024版）》：餐后2h正常 <7.8，受损 7.8~11.1，糖尿病 ≥11.1"
+    },
+    "hba1c": {
+      "label": "糖化血红蛋白 HbA1c (%)",
+      "unit": "%",
+      "high_warning": 5.7,
+      "high_danger": 6.5,
+      "note": "参考 ADA 2024 标准：正常 <5.7%，糖尿病前期 5.7~6.4%，糖尿病 ≥6.5%"
+    },
+    "blood_fat": {
+      "label": "血脂 - 总胆固醇 (mmol/L)",
+      "unit": "mmol/L",
+      "high_warning": 5.2,
+      "high_danger": 6.2,
+      "note": "参考《中国成人血脂异常防治指南（2023版）》：合适 <5.2，边缘 5.2~6.2，升高 ≥6.2"
+    },
+    "vitamin_d": {
+      "label": "维生素 D (ng/mL)",
+      "unit": "ng/mL",
+      "low_danger": 12,
+      "low_warning": 20,
+      "high_warning": 60,
+      "high_danger": 100,
+      "note": "参考 Endocrine Society 2024 指南：缺乏 <20，不足 20~30，充足 30~60，过量 >100"
+    },
+    "fasting_insulin": {
+      "label": "空腹胰岛素 (μIU/mL)",
+      "unit": "μIU/mL",
+      "low_warning": 2.6,
+      "high_warning": 15,
+      "high_danger": 25,
+      "note": "参考 HOMA-IR 相关研究：正常 2.6~24.9，偏高可能提示胰岛素抵抗"
+    },
+    "homa_ir": {
+      "label": "HOMA-IR 指数",
+      "unit": "",
+      "high_warning": 2.0,
+      "high_danger": 3.0,
+      "note": "参考国际共识：<2.0 正常，2.0~3.0 临界，≥3.0 胰岛素抵抗"
+    },
+    "weight_change": {
+      "label": "体重变化 (%/月)",
+      "unit": "%",
+      "high_warning": 3.0,
+      "high_danger": 5.0,
+      "note": "体重在1个月内波动超过此比例将触发预警"
+    }
+  },
+  "follow_up": {
+    "default_interval_days": 30,
+    "note": "新建客户时默认的回访间隔天数。可在客户编辑页单独调整。"
+  },
+  "alerts": {
+    "no_record_days": 3,
+    "note_no_record": "连续多少天无饮食记录则触发「漏记提醒」"
+  }
+}

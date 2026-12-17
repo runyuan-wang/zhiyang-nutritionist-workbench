@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>营养师工作台 - 使用说明</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "WenQuanYi Micro Hei", sans-serif;
+            color: #333;
+            line-height: 1.8;
+            padding: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #5A9BC0;
+            border-bottom: 3px solid #5A9BC0;
+            padding-bottom: 12px;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #4A8BAF;
+            margin-top: 30px;
+            border-left: 5px solid #5A9BC0;
+            padding-left: 15px;
+            font-size: 20px;
+        }
+        h3 {
+            color: #6BA3BE;
+            margin-top: 24px;
+            font-size: 16px;
+        }
+        blockquote {
+            background: #F0F7FA;
+            border-left: 4px solid #5A9BC0;
+            padding: 12px 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        th {
+            background: #5A9BC0;
+            color: white;
+            padding: 10px 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        td {
+            border: 1px solid #E0E0E0;
+            padding: 8px 12px;
+        }
+        tr:nth-child(even) {
+            background: #F8F9FA;
+        }
+        ul, ol {
+            padding-left: 24px;
+        }
+        li {
+            margin: 6px 0;
+        }
+        strong {
+            color: #4A8BAF;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #E0E0E0;
+            margin: 30px 0;
+        }
+        .tip {
+            background: #E8F5E9;
+            border: 1px solid #A5D6A7;
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin: 16px 0;
+        }
+        .warning {
+            background: #FFF3E0;
+            border: 1px solid #FFCC80;
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin: 16px 0;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .version-table td:first-child {
+            font-weight: 600;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #5A9BC0;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>营养师工作台 - 使用说明</h1>
+<blockquote>专为营养师打造的客户管理工具，简单好用，数据安全</blockquote>
+
+<div class="section">
+<h2>一、快速开始</h2>
+
+<h3>1. 安装软件</h3>
+<ol>
+    <li>双击 <strong>营养师工作台.exe</strong> 运行</li>
+    <li>软件会自动打开浏览器，显示主界面</li>
+    <li>如果没有自动打开，请手动访问：<strong>http://127.0.0.1:5002</strong></li>
+</ol>
+
+<h3>2. 激活软件</h3>
+<p>首次打开是<strong>试用版</strong>，可以体验基础功能。如需解锁更多功能：</p>
+<ol>
+    <li>点击右上角 <strong>设置</strong></li>
+    <li>在「激活码」输入框中粘贴您的激活码</li>
+    <li>点击 <strong>激活 / 升级</strong> 按钮</li>
+    <li>看到「激活成功」提示就搞定了！</li>
+</ol>
+<div class="tip">激活码请联系销售人员获取</div>
+</div>
+
+<hr>
+
+<div class="section">
+<h2>二、主要功能</h2>
+
+<h3>客户管理</h3>
+<p><strong>新建客户：</strong></p>
+<ol>
+    <li>点击首页的 <strong>新建客户</strong> 按钮</li>
+    <li>填写客户信息（姓名、手机号、性别、年龄、身高、体重等）</li>
+    <li>可以设置<strong>回访日期</strong>，软件会提前提醒您</li>
+    <li>点击 <strong>保存</strong> 完成</li>
+</ol>
+<p><strong>查看客户列表：</strong></p>
+<ul>
+    <li>点击 <strong>客户管理</strong> 查看所有客户</li>
+    <li>点击客户姓名可查看详情</li>
+</ul>
+
+<h3>录入饮食记录</h3>
+<ol>
+    <li>进入客户详情页</li>
+    <li>点击 <strong>录入饮食记录</strong></li>
+    <li>填写当天的饮食情况：
+        <ul>
+            <li>三餐吃了什么</li>
+            <li>喝了多少水</li>
+            <li>有没有运动</li>
+            <li>当天体重</li>
+        </ul>
+    </li>
+    <li>专业版还可以填写：空腹血糖、餐后血糖、血压、维生素D水平</li>
+    <li>点击 <strong>保存记录</strong></li>
+</ol>
+
+<h3>查看趋势</h3>
+<ol>
+    <li>进入客户详情页</li>
+    <li>点击 <strong>查看趋势分析</strong></li>
+    <li>可以看到：体重变化曲线、饮水量柱状图、饮食模式提示、异常预警（专业版）</li>
+</ol>
+
+<h3>生成报告</h3>
+<ol>
+    <li>进入客户详情页</li>
+    <li>点击 <strong>生成报告</strong></li>
+    <li>选择报告类型：
+        <ul>
+            <li><strong>客户版</strong>：温和友好，适合发给客户</li>
+            <li><strong>营养师版</strong>：专业详细，包含风险提示（专业版）</li>
+        </ul>
+    </li>
+    <li>可以导出为 <strong>HTML</strong> 或 <strong>PDF</strong> 文件</li>
+</ol>
+</div>
+
+<hr>
+
+<div class="section">
+<h2>三、特色功能</h2>
+
+<h3>提醒中心</h3>
+<p>点击 <strong>提醒</strong> 查看：</p>
+<ul>
+    <li><strong>回访提醒</strong>：到期需要跟进的客户</li>
+    <li><strong>漏打卡预警</strong>：连续3天没记录的客户（专业版）</li>
+    <li><strong>体重反弹预警</strong>：体重增加超过2kg的客户（专业版）</li>
+</ul>
+
+<h3>数据导入</h3>
+<p>支持两种导入方式：</p>
+<p><strong>方式一：Excel 导入</strong></p>
+<ol>
+    <li>准备 Excel 文件，表头包含：日期、餐次、食物内容</li>
+    <li>点击 <strong>导入</strong> → 选择客户 → 选择 Excel 文件</li>
+    <li>自动识别并导入，重复数据会跳过</li>
+</ol>
+<p><strong>方式二：JSON 导入</strong></p>
+<ul>
+    <li>适合从其他系统迁移数据</li>
+    <li>支持导入客户和饮食记录</li>
+</ul>
+
+<h3>客户标签（团队版）</h3>
+<ul>
+    <li>可以给客户打标签，如「减重」「糖尿病」「孕妇」</li>
+    <li>方便分组管理</li>
+    <li>点击 <strong>标签</strong> 管理标签</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="section">
+<h2>四、版本说明</h2>
+
+<table class="version-table">
+    <tr>
+        <th>功能</th>
+        <th>试用版</th>
+        <th>基础版 ¥199</th>
+        <th>专业版 ¥299</th>
+        <th>团队版 ¥399</th>
+    </tr>
+    <tr>
+        <td>客户数量</td>
+        <td>5个</td>
+        <td>50个</td>
+        <td>100个</td>
+        <td>无限</td>
+    </tr>
+    <tr>
+        <td>健康指标</td>
+        <td>2项</td>
+        <td>11项基础</td>
+        <td>16项完整</td>
+        <td>16项完整</td>
+    </tr>
+    <tr>
+        <td>自定义名称</td>
+        <td>❌</td>
+        <td>✅</td>
+        <td>✅</td>
+        <td>✅</td>
+    </tr>
+    <tr>
+        <td>回访提醒</td>
+        <td>❌</td>
+        <td>✅</td>
+        <td>✅</td>
+        <td>✅</td>
+    </tr>
+    <tr>
+        <td>异常预警</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>✅</td>
+        <td>✅</td>
+    </tr>
+    <tr>
+        <td>报告类型</td>
+        <td>客户版</td>
+        <td>客户版</td>
+        <td>客户+营养师</td>
+        <td>全部</td>
+    </tr>
+    <tr>
+        <td>Excel导入</td>
+        <td>❌</td>
+        <td>✅</td>
+        <td>✅</td>
+        <td>✅</td>
+    </tr>
+    <tr>
+        <td>数据导出</td>
+        <td>❌</td>
+        <td>CSV</td>
+        <td>完整</td>
+        <td>完整</td>
+    </tr>
+    <tr>
+        <td>客户标签</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>✅</td>
+    </tr>
+    <tr>
+        <td>自定义规则</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>✅</td>
+    </tr>
+</table>
+
+<p><strong>基础指标（11项）：</strong></p>
+<ul>
+    <li>饮食模式：早餐、蔬菜、蛋白质、主食、含糖饮料、零食、夜宵</li>
+    <li>健康指标：饮水、体重、空腹血糖、血脂、血压</li>
+</ul>
+
+<p><strong>进阶指标（专业版及以上，共16项）：</strong></p>
+<ul>
+    <li>在基础指标上增加：餐后血糖、糖化血红蛋白、空腹胰岛素、HOMA-IR、维生素D</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="section">
+<h2>五、常见问题</h2>
+
+<h3>Q: 软件打不开怎么办？</h3>
+<p>A: 1. 确保没有其他程序占用 5002 端口；2. 尝试重启电脑后再打开；3. 如果还是不行，联系客服获取帮助</p>
+
+<h3>Q: 数据会丢失吗？</h3>
+<p>A: 数据保存在本地 nutritionist.db 文件中，建议定期通过「导出所有数据」备份，备份文件是 JSON 格式，可以随时导入恢复</p>
+
+<h3>Q: 可以多人使用吗？</h3>
+<p>A: 基础版和专业版单机使用，团队版支持3个账号</p>
+
+<h3>Q: 激活码在哪里买？</h3>
+<p>A: 请联系销售人员购买，或在官方渠道下单</p>
+
+<h3>Q: 激活码可以换电脑用吗？</h3>
+<p>A: 可以！激活码绑定账号，不绑定电脑。换电脑后重新输入即可</p>
+
+<h3>Q: 到期了还能用吗？</h3>
+<p>A: 一次性买断，永久使用。到期后功能继续可用，只是停止更新</p>
+</div>
+
+<hr>
+
+<div class="section">
+<h2>六、医学指标参考范围</h2>
+
+<h3>血糖指标</h3>
+<table>
+    <tr><th>指标</th><th>正常范围</th><th>说明</th></tr>
+    <tr><td>空腹血糖</td><td>&lt; 6.1 mmol/L</td><td>理想：4.4-5.6</td></tr>
+    <tr><td>餐后2h血糖</td><td>&lt; 7.8 mmol/L</td><td>-</td></tr>
+    <tr><td>糖化血红蛋白</td><td>&lt; 5.7%</td><td>近2-3个月平均血糖</td></tr>
+    <tr><td>HOMA-IR</td><td>≤ 2.5</td><td>胰岛素抵抗指数</td></tr>
+</table>
+
+<h3>其他指标</h3>
+<table>
+    <tr><th>指标</th><th>正常范围</th><th>说明</th></tr>
+    <tr><td>血脂总胆固醇</td><td>2.8-5.17 mmol/L</td><td>-</td></tr>
+    <tr><td>血压</td><td>&lt; 140/90 mmHg</td><td>理想：120/80</td></tr>
+    <tr><td>维生素D</td><td>30-50 ng/mL</td><td>充足水平</td></tr>
+</table>
+
+<div class="warning">以上指标仅供参考，不能替代医学诊断。如有健康问题，请咨询医生。</div>
+</div>
+
+<hr>
+
+<div class="section">
+<h2>七、数据安全</h2>
+<ul>
+    <li>所有数据保存在您的电脑本地</li>
+    <li>不会上传到任何服务器</li>
+    <li>不需要联网使用</li>
+    <li>支持数据备份和恢复</li>
+</ul>
+</div>
+
+<div class="footer">
+    <p>营养师工作台 · 本地运行 · 数据存储在本机</p>
+    <p>分析结果仅供参考，不构成医学诊断</p>
+</div>
+
+</body>
+</html>
